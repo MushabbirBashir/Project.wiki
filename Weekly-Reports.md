@@ -1,2 +1,6 @@
 ## Week 3 Report
 [Task 1 Report.pdf](https://github.com/user-attachments/files/16741143/Task.1.Report.pdf)
+
+## Week 4 Report
+[Task 2 Report.pdf](https://github.com/user-attachments/files/16748759/Task.2.Report.pdf)
+
